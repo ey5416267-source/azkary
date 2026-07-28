@@ -1,0 +1,1 @@
+Azkary does not collect, store, or share personal user data. The bot only processes the information necessary to provide its features through Discord's API. No personal information is sold or shared with third parties.
